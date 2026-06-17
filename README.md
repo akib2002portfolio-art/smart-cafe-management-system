@@ -1,9 +1,10 @@
-# Food_ordering_web
-
 ![WhatsApp Image 2024-07-31 at 12 14 34_7f6a556a](https://github.com/user-attachments/assets/06f6422f-2fa0-4b6f-a6b1-ff1fce770392)
+
 🍽️ Cafeteria Management System
 
 A modern cafeteria management platform designed to streamline food ordering, inventory tracking, ticket management, and sales analytics. The system enables customers to place orders efficiently while providing administrators with real-time insights into cafeteria operations.
+
+live demo : https://code-arcade.github.io/food-order-web/
 
 🚀 Features
 👨‍🍳 Food Ordering System
